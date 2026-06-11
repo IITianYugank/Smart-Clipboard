@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Clipboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="bg-canvas"></canvas>
+    <header>
+      <h1>&#128203; Smart Clipboard</h1>
+      <p class="subtitle">Your personal snippet vault</p>
+    </header>
+
+    <main>
+      <!-- Search -->
+      <section class="search-section">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Search snippets by title or tags..."
+          autocomplete="off"
+        />
+      </section>
+
+      <!-- Add Snippet Form -->
+      <section class="form-section">
+        <h2>Add New Snippet</h2>
+        <form id="snippet-form">
+          <div class="form-group">
+            <label for="title">Title</label>
+            <input type="text" id="title" placeholder="e.g. Fetch wrapper" required />
+          </div>
+
+          <div class="form-group">
+            <label for="content">Content</label>
+            <textarea id="content" rows="6" placeholder="Paste your code or text here..." required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="tags">Tags <span class="hint">(comma-separated)</span></label>
+            <input type="text" id="tags" placeholder="e.g. js, utils, async" />
+          </div>
+
+          <button type="submit" class="btn-primary">Add Snippet</button>
+        </form>
+      </section>
+
+      <!-- Snippets Grid -->
+      <section class="snippets-section">
+        <h2>Saved Snippets</h2>
+        <div id="snippets-container"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made With ❤️ By Yugank</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
